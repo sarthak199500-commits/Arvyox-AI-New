@@ -1,0 +1,53 @@
+/* ————— Arvyox "Studio Dusk" design tokens (docs/design-research.md §6.1) ————— */
+:root {
+  /* palette */
+  --studio-0: #EDEEF0;
+  --studio-1: #F7F7F8;
+  --ink-950: #0A0D16;
+  --ink-800: #141A2A;
+  --ink-700: #1C2438;
+  --ink-text: #101321;
+  --chalk: #F2F0EA;
+  --pulse-blue: #3D5AFE;
+  --pulse-rose: #FF4D6D;
+  --pulse-saffron: #FFB454;
+  --signal-green: #2BD576;
+  --signal-red: #FF4D4D;
+
+  --grad-pulse: linear-gradient(100deg, var(--pulse-blue), var(--pulse-rose) 52%, var(--pulse-saffron));
+
+  /* current act (JS flips these on --act) */
+  --bg: var(--studio-0);
+  --fg: var(--ink-text);
+  --hairline: rgba(16, 19, 33, 0.12);
+  --card-bg: var(--studio-1);
+
+  /* type */
+  --font-display: 'Clash Display', 'Anek Devanagari', system-ui, sans-serif;
+  --font-body: 'Satoshi', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --size-hero: clamp(2.9rem, 7.2vw, 6.6rem);
+  --size-word: clamp(7rem, 17vw, 19rem);
+  --size-h2: clamp(2.2rem, 5.4vw, 4.6rem);
+  --size-index: clamp(2.4rem, 6.4vw, 5.6rem);
+  --size-body: clamp(1rem, 1.1vw, 1.15rem);
+  --size-meta: 0.72rem;
+
+  /* rhythm */
+  --pad-section: clamp(6rem, 14vh, 12.5rem);
+  --pad-x: clamp(1.25rem, 4vw, 4.5rem);
+  --radius-card: 18px;
+  --frame-max: 1440px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-ui: 0.42s;
+}
+
+body[data-act='dark'] {
+  --bg: var(--ink-950);
+  --fg: var(--chalk);
+  --hairline: rgba(242, 240, 234, 0.1);
+  --card-bg: var(--ink-800);
+}

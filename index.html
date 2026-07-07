@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arvyox AI — Every customer, answered</title>
+  <meta name="description" content="Arvyox designs and runs AI agents that answer every call and every WhatsApp — in Hindi, English, or Hinglish. Live in 7 days." />
+  <meta property="og:title" content="Arvyox AI — Every customer, answered" />
+  <meta property="og:description" content="Voice & WhatsApp AI agents, fluent in your customer's language. Live in 7 days." />
+  <meta name="theme-color" content="#EDEEF0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230A0D16'/%3E%3Ccircle cx='16' cy='13' r='6.5' fill='url(%23g)'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%233D5AFE'/%3E%3Cstop offset='.5' stop-color='%23FF4D6D'/%3E%3Cstop offset='1' stop-color='%23FFB454'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-act="light">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__brand">ARVYOX<span class="tm">AI</span></span>
+      <span class="preloader__count mono" id="preCount">000</span>
+      <span class="preloader__line mono">initialising voice agent…</span>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Arvyox AI — home">ARVYOX<span class="tm">AI</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#story">The problem</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#process">How it works</a>
+      <a href="#industries">Industries</a>
+    </nav>
+    <div class="nav__right">
+      <span class="nav__live mono"><i class="dot dot--green" aria-hidden="true"></i>AGENT LIVE</span>
+      <a class="btn btn--primary btn--sm" href="#start" data-evt="demo_start">Talk to our AI</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ ACT I · HERO ============ -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero__stage" aria-hidden="true">
+        <span class="hero__word" id="heroWord"><span class="hero__word-inner" id="heroWordInner">Answered</span></span>
+        <div class="hero__glass"></div>
+        <picture class="hero__poster" id="heroPoster">
+          <img src="/poster/robot.png" alt="" width="820" height="820" loading="eager" fetchpriority="low" />
+        </picture>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow mono split">[ VOICE + WHATSAPP AI AGENTS — BUILT FOR INDIA ]</p>
+        <h1 class="hero__title split">Never miss another&nbsp;customer.</h1>
+        <p class="hero__sub split">Arvyox designs and runs AI agents that answer every call and every WhatsApp — in Hindi, English, or Hinglish. At 3&nbsp;pm or 3&nbsp;am. Live in 7&nbsp;days.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="#start" data-evt="demo_start"><span class="btn__mic" aria-hidden="true"></span>Talk to our AI</a>
+          <a class="btn btn--ghost" href="https://wa.me/919999999999?text=Hi%20Arvyox%2C%20show%20me%20the%20demo" data-evt="wa_click" rel="noopener" target="_blank"><i class="dot dot--green" aria-hidden="true"></i>WhatsApp the demo</a>
+        </div>
+      </div>
+
+      <div class="hero__meta mono" aria-hidden="true">
+        <span>LUCKNOW, IN — 26.85°N 80.95°E</span>
+        <span class="hero__scrollhint">SCROLL ↓</span>
+        <span>EVERY CUSTOMER, ANSWERED</span>
+      </div>
+
+      <!-- live transcript ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track mono" id="tickerTrack"></div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>Voice agents</span><i>·</i><span>WhatsApp</span><i>·</i><span>Hinglish fluent</span><i>·</i><span>24 / 7</span><i>·</i><span>Live in 7 days</span><i>·</i>
+      </div>
+    </section>
+
+    <!-- ============ ACT II · THE PROBLEM (pinned story) ============ -->
+    <section class="story section--ink" id="story" data-theme="dark">
+      <div class="story__pin">
+        <p class="section-label mono">[ 01 — THE PROBLEM ]</p>
+
+        <div class="story__beats">
+          <article class="story__beat is-active" data-beat="0">
+            <span class="story__clock mono">23:47</span>
+            <h2 class="story__line">A customer just called.<br />Nobody answered.</h2>
+            <p class="story__sub">After closing time, your best lead is a missed-call notification.</p>
+          </article>
+          <article class="story__beat" data-beat="1">
+            <span class="story__clock mono">23:49</span>
+            <h2 class="story__line">They didn't wait.<br />They called the next number on Google.</h2>
+            <p class="story__sub">Two minutes. That's how long a hot enquiry stays yours.</p>
+          </article>
+          <article class="story__beat" data-beat="2">
+            <span class="story__clock mono">EVERY NIGHT</span>
+            <h2 class="story__line">Every lunch rush. Every festival.<br />Every single night.</h2>
+            <p class="story__sub">You paid to make the phone ring. Unanswered, it rings for your competitor.</p>
+          </article>
+        </div>
+
+        <!-- rig-style diagram that takes a side -->
+        <div class="story__diagram mono" aria-label="Without Arvyox a call is missed; with Arvyox it is answered, booked and followed up">
+          <div class="diagram__row diagram__row--dead">
+            <span class="diagram__node">INCOMING CALL</span>
+            <span class="diagram__wire diagram__wire--cut"><b>✕</b></span>
+            <span class="diagram__node diagram__node--dead">MISSED</span>
+          </div>
+          <div class="diagram__row diagram__row--live">
+            <span class="diagram__node">INCOMING CALL</span>
+            <span class="diagram__wire"><b>→</b></span>
+            <span class="diagram__node diagram__node--agent">ARVYOX AGENT</span>
+            <span class="diagram__wire"><b>→</b></span>
+            <span class="diagram__node diagram__node--ok">ANSWERED · BOOKED · FOLLOWED&nbsp;UP</span>
+          </div>
+        </div>
+
+        <div class="story__progress" aria-hidden="true"><i id="storyBar"></i></div>
+      </div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement section--ink" data-theme="dark" aria-label="What Arvyox is">
+      <p class="section-label mono">[ 02 — THE ANSWER ]</p>
+      <h2 class="statement__text split-lines">
+        <span>Your business</span>
+        <span>just learned</span>
+        <span>to <em>speak.</em></span>
+      </h2>
+      <p class="statement__para split">Arvyox agents pick up your phone line, your WhatsApp, and your website chat — greet customers like a person, answer from your real business data, and book the job before the competition wakes up. You approve everything. We build and run everything.</p>
+    </section>
+
+    <!-- ============ CAPABILITIES ============ -->
+    <section class="caps section--ink" id="capabilities" data-theme="dark">
+      <p class="section-label mono">[ 03 — CAPABILITIES ]</p>
+      <h2 class="caps__title split">Your front desk, unleashed.</h2>
+      <div class="caps__grid">
+        <article class="card" data-tilt>
+          <span class="card__idx mono">[ 01 ]</span>
+          <h3>Answers like a human.</h3>
+          <p>Natural voice that handles interruptions, small talk and second thoughts — never a robotic phone tree.</p>
+        </article>
+        <article class="card" data-tilt>
+          <span class="card__idx mono">[ 02 ]</span>
+          <h3>Fluent in Hinglish.</h3>
+          <p>"Haan, Tuesday ka slot book kar do" just works. Hindi, English, and the code-switching in between.</p>
+        </article>
+        <article class="card" data-tilt>
+          <span class="card__idx mono">[ 03 ]</span>
+          <h3>Books, reminds, follows up.</h3>
+          <p>Calendar slots filled, WhatsApp confirmations sent, no-shows chased — without you touching a thing.</p>
+        </article>
+        <article class="card" data-tilt>
+          <span class="card__idx mono">[ 04 ]</span>
+          <h3>Knows when to hand off.</h3>
+          <p>Sensitive or complex? The agent transfers warmly to your team with the full conversation attached.</p>
+        </article>
+        <article class="card" data-tilt>
+          <span class="card__idx mono">[ 05 ]</span>
+          <h3>Safe by design.</h3>
+          <p>Grounded answers from your data only. DPDP-compliant, DND-scrubbed, hosted in India.</p>
+        </article>
+        <article class="card" data-tilt>
+          <span class="card__idx mono">[ 06 ]</span>
+          <h3>Live in 7 days.</h3>
+          <p>We design, train and launch it for you — done-for-you, not do-it-yourself. You approve, it answers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process section--ink" id="process" data-theme="dark">
+      <p class="section-label mono">[ 04 — HOW IT WORKS ]</p>
+      <h2 class="process__title split">We build. You approve.<br/>It answers.</h2>
+      <div class="process__timeline">
+        <div class="process__rail" aria-hidden="true"><i id="processBar"></i></div>
+        <ol class="process__steps">
+          <li class="process__step">
+            <span class="process__day mono">DAY 01</span>
+            <h3>Discovery</h3>
+            <p>We map your calls, FAQs, prices and tone — everything your best receptionist knows.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__day mono">DAY 03</span>
+            <h3>Preview</h3>
+            <p>You call your own agent and hear it answer. Change anything. Approve when it sounds like you.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__day mono">DAY 07</span>
+            <h3>Live</h3>
+            <p>Your number answers every call and message — and keeps learning from every conversation.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ INDUSTRIES (giant index) ============ -->
+    <section class="industries section--ink" id="industries" data-theme="dark">
+      <p class="section-label mono">[ 05 — WHO IT'S FOR ]</p>
+      <ul class="index">
+        <li class="index__row">
+          <span class="index__num mono">01</span>
+          <h3 class="index__name">Real Estate</h3>
+          <p class="index__note">"Site visit at 6? Booked, reminded, confirmed."</p>
+        </li>
+        <li class="index__row">
+          <span class="index__num mono">02</span>
+          <h3 class="index__name">Clinics</h3>
+          <p class="index__note">Appointments filled while the front desk is with patients.</p>
+        </li>
+        <li class="index__row">
+          <span class="index__num mono">03</span>
+          <h3 class="index__name">Coaching</h3>
+          <p class="index__note">Every batch-timing enquiry answered at 11 pm.</p>
+        </li>
+        <li class="index__row">
+          <span class="index__num mono">04</span>
+          <h3 class="index__name">D2C Brands</h3>
+          <p class="index__note">"Where is my order?" answered before it's typed twice.</p>
+        </li>
+        <li class="index__row">
+          <span class="index__num mono">05</span>
+          <h3 class="index__name">Logistics</h3>
+          <p class="index__note">Delivery updates in the customer's language, not yours.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ ACT III · OUTCOMES ============ -->
+    <section class="outcomes" id="outcomes" data-theme="light">
+      <p class="section-label mono">[ 06 — WHAT YOU GET ]</p>
+      <h2 class="outcomes__title split">Numbers we'll put<br/>our name on.</h2>
+      <div class="outcomes__grid">
+        <div class="stat">
+          <span class="stat__value"><b class="stat__num" data-count="1" data-prefix="&lt;">&lt;1</b><i>s</i></span>
+          <span class="stat__label mono">PICKUP TIME</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value"><b class="stat__num" data-count="24">24</b><i>/7</i></span>
+          <span class="stat__label mono">ALWAYS ON</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value"><b class="stat__num" data-count="3">3</b><i>+</i></span>
+          <span class="stat__label mono">LANGUAGES</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value"><b class="stat__num" data-count="7">7</b><i>days</i></span>
+          <span class="stat__label mono">TO GO LIVE</span>
+        </div>
+      </div>
+      <p class="outcomes__foot mono">No inflated percentages. No "00%". Real deployments, honest figures.</p>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="cta" id="start" data-theme="light">
+      <div class="cta__pulse" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="section-label mono">[ 07 — START ]</p>
+      <h2 class="cta__title split">Ready when your<br/>phone rings.</h2>
+      <p class="cta__sub split">Two ways to start — talk to the agent right now, or book fifteen minutes with a human. Either way, you'll get an answer. That's rather the point.</p>
+      <div class="cta__btns">
+        <a class="btn btn--primary btn--lg" href="https://wa.me/919999999999?text=Hi%20Arvyox%2C%20I%20want%20my%20business%20to%20answer%20every%20customer" data-evt="demo_start" rel="noopener" target="_blank"><span class="btn__mic" aria-hidden="true"></span>Talk to our AI</a>
+        <a class="btn btn--ghost btn--lg" href="mailto:hello@arvyox.ai?subject=15-minute%20call" data-evt="call_booked">Book a 15-min call</a>
+      </div>
+      <p class="cta__note mono">WE REPLY WITHIN 10 MINUTES, 9AM–9PM. USUALLY THE AGENT DOES IT FASTER.</p>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" data-theme="dark">
+    <div class="footer__top">
+      <span class="footer__wordmark" aria-hidden="true">ARVYOX</span>
+    </div>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <span class="footer__head mono">SOLUTIONS</span>
+        <a href="#capabilities">AI Voice Agents</a>
+        <a href="#capabilities">WhatsApp AI Agents</a>
+        <a href="#capabilities">Website Concierge</a>
+      </div>
+      <div class="footer__col">
+        <span class="footer__head mono">COMPANY</span>
+        <a href="#industries">Industries</a>
+        <a href="#process">How it works</a>
+        <a href="#outcomes">Outcomes</a>
+      </div>
+      <div class="footer__col">
+        <span class="footer__head mono">CONTACT</span>
+        <a href="mailto:hello@arvyox.ai">hello@arvyox.ai</a>
+        <a href="https://wa.me/919999999999" rel="noopener" target="_blank">WhatsApp us</a>
+        <span>Lucknow, Uttar Pradesh</span>
+      </div>
+      <div class="footer__col">
+        <span class="footer__head mono">LEGAL</span>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <span class="mono footer__dpdp">DPDP-READY · DATA IN INDIA</span>
+      </div>
+    </div>
+    <div class="footer__bar mono">
+      <span>© 2026 ARVYOX AI</span>
+      <span>HAR CUSTOMER KO JAWAB<span aria-hidden="true"> · हर कस्टमर को जवाब</span></span>
+      <span>26.85°N 80.95°E</span>
+    </div>
+  </footer>
+
+</body>
+</html>
